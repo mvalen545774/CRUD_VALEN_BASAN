@@ -1,0 +1,37 @@
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f4f1ec;
+    color: #1a1a1a;
+}
+
+.navbar {
+    background-color: #1a1a2e;
+    padding: 1rem 2rem;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #e8c97e !important;
+}
+
+.btn-primary {
+    background-color: #1a1a2e;
+    border-color: #1a1a2e;
+}
+
+.btn-primary:hover {
+    background-color: #e8c97e;
+    border-color: #e8c97e;
+    color: #1a1a2e;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+}
